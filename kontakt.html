@@ -665,6 +665,35 @@ footer .sig i{display:inline-block;font-style:normal}
  html:not(.wow-noload) .vh>h1{animation-delay:1.26s}html:not(.wow-noload) .vh>.h2{animation-delay:1.34s}html:not(.wow-noload) .vh>.row{animation-delay:1.46s}
  html:not(.wow-noload) .vh-demo .ld-client{animation-delay:1.45s}
 }
+
+/* 29.11 Давид: крупные снимки наших примеров на главной (Bella, Preklad) */
+.shows{margin-inline:calc(50% - 50vw);padding:clamp(56px,8vw,150px) var(--pad) clamp(40px,5vw,100px);display:grid;gap:clamp(90px,10vw,190px)}
+main>.stage+.shows{margin-top:0}
+.show{position:relative;display:block;color:inherit;text-decoration:none;width:min(82vw,1480px)}
+.show.sh-p{justify-self:end}
+.sh-pc{position:relative;border-radius:clamp(12px,1.4vw,24px);overflow:hidden;background:#1b1b1f;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.sh-bar{position:relative;z-index:1;display:flex;align-items:center;gap:7px;height:clamp(26px,2.4vw,40px);padding:0 16px;background:#24242a}
+.sh-bar i{width:10px;height:10px;border-radius:50%;background:#4a4a52}
+.sh-bar span{margin-left:12px;font:500 clamp(11px,.85vw,14px)/1 var(--mono,monospace);color:#a9acc6}
+.sh-in{display:block}
+.sh-pc img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.sh-ph{position:absolute;z-index:2;top:22%;width:clamp(150px,15vw,280px);aspect-ratio:390/844;border-radius:clamp(18px,2vw,36px);overflow:hidden;border:clamp(5px,.5vw,9px) solid #0d0d0d;outline:1px solid #3a3a44;box-shadow:0 30px 70px -20px rgba(0,0,0,.8);background:#0d0d0d}
+.sh-b .sh-ph{right:clamp(-90px,-5vw,-20px)}
+.sh-p .sh-ph{left:clamp(-90px,-5vw,-20px)}
+.sh-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.sh-cap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin:clamp(20px,2vw,34px) 0 0;font:400 clamp(15px,1.1vw,20px)/1.3 var(--sans);color:var(--muted)}
+.sh-p .sh-cap{justify-content:flex-end}
+.sh-cap b{font:500 clamp(30px,3.4vw,68px)/1 var(--sans);letter-spacing:-.035em;color:inherit}
+.sh-go{color:var(--blue);font-weight:600}
+@media(hover:hover){.show:hover .sh-pc img{transform:scale(1.03)}}
+@media(max-width:760px){
+  .shows{gap:64px;padding-top:56px}
+  .show,.show.sh-p{width:100%;justify-self:stretch}
+  .sh-pc{display:none}
+  .sh-ph{position:relative;top:auto;left:auto;right:auto;margin:0 auto;width:min(80vw,340px);aspect-ratio:390/720;border-radius:30px}
+  .sh-cap,.sh-p .sh-cap{justify-content:center;text-align:center}
+  .sh-cap b{font-size:34px;width:100%}
+}
 </style>
 <style>
 /* ===== multi-page: doors, page hero, next link, page transition (build_site.py) ===== */
@@ -942,6 +971,8 @@ const T = {
     "mobileAlt": "Mobilná verzia webu Studio Bella",
     "garageDesc": "Web autoservisu. Kalkulačka ukáže cenu prezutia vopred a zákazník si hneď vyberie deň a čas.",
     "translationName": "Pred a po",
+    "shB": "Salón s online rezerváciou",
+    "shP": "Web v štyroch jazykoch",
     "translationDesc": "Porovnajte pôvodnú stránku s ukrajinskou a ruskou verziou.",
     "moreWork": "Ďalšie projekty vrátane rezervačného bota",
     "sending": "Odosielam…",
@@ -1158,6 +1189,8 @@ const T = {
     "mobileAlt": "Studio Bella salon website on mobile",
     "garageDesc": "A garage website. The calculator shows the price up front and the customer picks a day and time.",
     "translationName": "Before and after",
+    "shB": "Salon with online booking",
+    "shP": "A website in four languages",
     "translationDesc": "Compare the original page with its Ukrainian and Russian versions.",
     "moreWork": "Booking bot and other projects",
     "sending": "Sending…",
@@ -1354,6 +1387,8 @@ const T = {
     "mobileAlt": "Мобильная версия сайта Studio Bella",
     "garageDesc": "Сайт автосервиса. Калькулятор сразу показывает цену, клиент выбирает день и время.",
     "translationName": "До и после перевода",
+    "shB": "Салон с онлайн-записью",
+    "shP": "Сайт на четырёх языках",
     "translationDesc": "Сравните исходную страницу с версиями на украинском и русском.",
     "moreWork": "Бот для записи и другие проекты",
     "sending": "Отправляю…",
@@ -1551,6 +1586,8 @@ const T = {
     "mobileAlt": "Мобільна версія сайту Studio Bella",
     "garageDesc": "Сайт автосервісу. Калькулятор одразу показує ціну, клієнт обирає день і час.",
     "translationName": "До і після перекладу",
+    "shB": "Салон з онлайн-записом",
+    "shP": "Сайт чотирма мовами",
     "translationDesc": "Порівняйте початкову сторінку з українською та російською версіями.",
     "moreWork": "Бот для запису та інші проєкти",
     "sending": "Надсилаю…",
@@ -1859,16 +1896,16 @@ const HERO = {
 for (const l in HERO) Object.assign(T[l], HERO[l]);
 const VH = {   // 28.11: first screen «Плакат» (the owner chose B); the texts are the existing hero lines, the price from hpShort
   sk: {vhK1: "Davyd Konstantinov · Bratislava", vhK2: "Weby s online rezerváciou · SK / EN / RU / UA", vhH1a: "Zákazník\nsa objedná", vhH1b: "sám.",
-    vhLead: "Pre salóny, autoservisy a lektorov robím weby s online rezerváciou a dopytmi. Najprv uvidíte hotový web. Platíte, až keď ste spokojní.",
+    vhLead: "Najprv uvidíte hotový web. Platíte, až keď ste spokojní.",
     vhPa: "Web od", vhPn: "250 €", vhPb: "s rezerváciou od 350 €"},
   en: {vhK1: "Davyd Konstantinov · Bratislava", vhK2: "Websites with online booking · SK / EN / RU / UA", vhH1a: "Customers\nbook", vhH1b: "themselves.",
-    vhLead: "I build websites with online booking and enquiry forms for salons, car workshops and tutors. You see the finished site first. You pay only when you're happy.",
+    vhLead: "You see the finished site first. You pay only when you're happy.",
     vhPa: "Website from", vhPn: "€250", vhPb: "with booking from €350"},
   ru: {vhK1: "Davyd Konstantinov · Братислава", vhK2: "Сайты с онлайн-записью · SK / EN / RU / UA", vhH1a: "Клиент\nзаписывается", vhH1b: "сам.",
-    vhLead: "Делаю сайты с онлайн-записью и заявками для салонов, автосервисов и репетиторов. Сначала вы видите готовый сайт. Платите, только когда всё нравится.",
+    vhLead: "Сначала вы видите готовый сайт. Платите, только когда всё нравится.",
     vhPa: "Сайт от", vhPn: "250 €", vhPb: "с записью от 350 €"},
   uk: {vhK1: "Davyd Konstantinov · Братислава", vhK2: "Сайти з онлайн-записом · SK / EN / RU / UA", vhH1a: "Клієнт\nзаписується", vhH1b: "сам.",
-    vhLead: "Роблю сайти з онлайн-записом і заявками для салонів, автосервісів і репетиторів. Спочатку ви бачите готовий сайт. Платите, лише коли все подобається.",
+    vhLead: "Спочатку ви бачите готовий сайт. Платите, лише коли все подобається.",
     vhPa: "Сайт від", vhPn: "250 €", vhPb: "із записом від 350 €"}
 };
 for (const l in VH) Object.assign(T[l], VH[l]);
