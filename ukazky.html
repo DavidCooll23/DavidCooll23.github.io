@@ -668,15 +668,18 @@ footer .sig i{display:inline-block;font-style:normal}
 
 
 /* 29.11: phone first screen = headline + one big picture + one button; the live demo stays for computers */
-.vh-ph{display:none}
+.vh-phw{display:none}
 .vh-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 @media(max-width:900px){
- .vh-ph{display:block;margin:20px 0 0;height:clamp(280px,44svh,440px);border-radius:22px;overflow:hidden;border:1px solid #ffffff26;box-shadow:0 30px 70px -30px #2b35c4;background:#e9efe9}
- .vh .lead,.vh .price,.vh .cta a:not(.m),.vh-demo,.vh #live-demo{display:none}
- .vh .row{padding-top:18px}
+ .vh-phw{display:block;position:relative;isolation:isolate;margin:20px 0 0}.vh-phw .glow{right:-30%;top:-25%;width:360px}
+ .vh-ph{display:block;margin:0;height:clamp(230px,37svh,400px);border-radius:22px;overflow:hidden;border:1px solid #ffffff26;box-shadow:0 30px 70px -30px #2b35c4;background:#e9efe9}
+ .vh .lead,.vh .cta a:not(.m),.vh-demo,.vh #live-demo{display:none}
+ .vh .row{padding-top:16px;gap:12px}
+ .vh .price{order:-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font-size:11px}
+ .vh .price b{display:inline;font-size:24px;margin:0;color:#f6df45}
  .vh .cta a.m{white-space:normal;text-align:center;line-height:1.2}
 }
-@media(prefers-reduced-motion:no-preference){.vh>.vh-ph{animation-delay:.2s}html:not(.wow-noload) .vh>.vh-ph{animation-delay:1.4s}}
+@media(prefers-reduced-motion:no-preference){.vh>.vh-phw{animation-delay:.2s}html:not(.wow-noload) .vh>.vh-phw{animation-delay:1.4s}}
 /* 29.11: one price + no-risk block (the owner's fears: hidden fees, commissions, slow changes, no reviews) */
 .offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,80px);padding:clamp(56px,7vw,140px) 0;color:#f2f2f6}
 .offer h2{font:500 clamp(28px,3.2vw,54px)/1.05 var(--sans);letter-spacing:-.035em;margin:0}
