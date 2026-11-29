@@ -666,6 +666,41 @@ footer .sig i{display:inline-block;font-style:normal}
  html:not(.wow-noload) .vh-demo .ld-client{animation-delay:1.45s}
 }
 
+
+/* 29.11: phone first screen = headline + one big picture + one button; the live demo stays for computers */
+.vh-ph{display:none}
+.vh-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+@media(max-width:900px){
+ .vh-ph{display:block;margin:20px 0 0;height:clamp(280px,44svh,440px);border-radius:22px;overflow:hidden;border:1px solid #ffffff26;box-shadow:0 30px 70px -30px #2b35c4;background:#e9efe9}
+ .vh .lead,.vh .price,.vh .cta a:not(.m),.vh-demo,.vh #live-demo{display:none}
+ .vh .row{padding-top:18px}
+ .vh .cta a.m{white-space:normal;text-align:center;line-height:1.2}
+}
+@media(prefers-reduced-motion:no-preference){.vh>.vh-ph{animation-delay:.2s}html:not(.wow-noload) .vh>.vh-ph{animation-delay:1.4s}}
+/* 29.11: one price + no-risk block (the owner's fears: hidden fees, commissions, slow changes, no reviews) */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,80px);padding:clamp(56px,7vw,140px) 0;color:#f2f2f6}
+.offer h2{font:500 clamp(28px,3.2vw,54px)/1.05 var(--sans);letter-spacing:-.035em;margin:0}
+.of-price{border-radius:clamp(18px,2vw,32px);background:#14151f;border:1px solid #ffffff1f;padding:clamp(24px,3vw,52px)}
+.of-k{font:500 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#9c9eae;margin:0 0 16px}
+.of-eur{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:clamp(18px,2vw,30px) 0}
+.of-eur b{font:500 clamp(56px,6vw,104px)/.9 "Unbounded",var(--display);letter-spacing:-.05em;color:#f6df45}
+.of-eur span{font:500 15px/1.3 var(--sans);color:#b9bbc9}
+.of-inc{margin:0 0 8px;font-weight:600}
+.of-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.of-list li{position:relative;padding-left:28px;color:#d7d8e0;line-height:1.4}
+.of-list li::before{content:"✓";position:absolute;left:0;color:#f6df45;font-weight:700}
+.of-note{margin:20px 0 0;font-size:14px;color:#9c9eae}
+.of-honest{margin:14px 0 0;max-width:46ch;color:#b9bbc9;font-size:clamp(16px,1.2vw,19px);line-height:1.45}
+.of-steps{list-style:none;counter-reset:of;margin:clamp(20px,2.4vw,36px) 0 0;padding:0;display:grid;gap:0}
+.of-steps li{counter-increment:of;display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px 0;border-top:1px solid #ffffff1f}
+.of-steps li::before{content:counter(of,decimal-leading-zero);grid-row:span 2;font:500 13px/1.7 var(--mono);color:#8f97ff}
+.of-steps b{font:600 clamp(17px,1.3vw,21px)/1.25 var(--sans)}
+.of-steps span{color:#b9bbc9;line-height:1.45;margin-top:4px}
+.of-cta{margin:clamp(20px,2.4vw,36px) 0 0}
+@media(max-width:900px){.offer{grid-template-columns:1fr;padding:56px 0}}
+.qf label.qs{display:flex;gap:12px;align-items:flex-start;margin:18px 0 0;font-weight:500;line-height:1.35;cursor:pointer}
+.qf .qs input{width:22px;height:22px;min-height:0;margin:0;padding:0;flex:none;accent-color:#f6df45}
+
 /* 29.11 Давид: крупные снимки наших примеров на главной (Bella, Preklad) */
 .shows{margin-inline:calc(50% - 50vw);padding:clamp(56px,8vw,150px) var(--pad) clamp(40px,5vw,100px);display:grid;gap:clamp(90px,10vw,190px)}
 main>.stage+.shows{margin-top:0}
@@ -772,7 +807,7 @@ html.pt-in .curtain{display:none}
 <script>(()=>{const m=document.getElementById('nv-menu');m.addEventListener('click',e=>{if(e.target.closest('a'))m.close()},true)})()/* a menu link closes the menu first, then does its own job */</script>
 <script>window.PG={t:"n_who_h",d:"n_who_p"}</script>
 <main>
-<section class="phero biz long"><p class="kicker"><i>03</i> <span>Davyd Konstantinov</span></p><h1 data-split>Davyd Konstantinov</h1><p class="pdeal" data-i="deal">Web od 250 € · bez mesačných poplatkov · platíte až po tom, čo uvidíte hotový web</p></section>
+<section class="phero biz long"><p class="kicker"><i>03</i> <span>Davyd Konstantinov</span></p><h1 data-split>Davyd Konstantinov</h1><p class="pdeal" data-i="deal">Web s rezerváciou 350 € · bez mesačných poplatkov · ukážka pre váš salón zadarmo</p></section>
 <section id="kto" class="biz nb-who">
   <div class="nb-who__photo" data-clip><img data-src="media/davyd-sunset-640.webp" data-srcset="media/davyd-sunset-360.webp 360w, media/davyd-sunset-640.webp 640w" sizes="(max-width:760px) 320px, 400px" width="640" height="640" loading="lazy" decoding="async" alt="Davyd Konstantinov" data-alt="meAlt"></div>
   <div class="nb-who__text">
@@ -818,8 +853,8 @@ html.pt-in .curtain{display:none}
     <section id="faq" class="nb-faq">
       <h2 data-split data-i="n_faq_h">Časté otázky</h2>
       <div class="faq" data-reveal>
-        <details class="qa" open><summary><h3 data-i="q1">Koľko stojí web?</h3></summary><p data-i="a1">Jednoduchý web alebo landing page od 250 €, web s online rezerváciou a panelom od 350 €. Presnú cenu poviem pred začiatkom práce.</p></details>
-        <details class="qa"><summary><h3 data-i="q5">Za aký čas bude web hotový?</h3></summary><p data-i="a5">Jednoduchý web do 5 dní, web s online rezerváciou do 10 dní. Počítam od chvíle, keď mi pošlete zoznam služieb, cenník a fotky.</p></details>
+        <details class="qa" open><summary><h3 data-i="q1">Koľko stojí web?</h3></summary><p data-i="a1">Web s online rezerváciou stojí 350 € jednorazovo a všetko zo zoznamu je v cene. Ukážka pre váš salón je zadarmo. Mesačne mi neplatíte nič.</p></details>
+        <details class="qa"><summary><h3 data-i="q5">Za aký čas bude web hotový?</h3></summary><p data-i="a5">Bezplatnú ukážku pošlem do 3 dní od žiadosti. Hotový web do 10 dní od chvíle, keď mi pošlete služby, cenník a fotky.</p></details>
         <details class="qa"><summary><h3 data-i="q6">Čo ak sa mi web nebude páčiť?</h3></summary><p data-i="a6">Najprv vám pošlem odkaz na hotový web a upravím ho podľa vašich pripomienok. Platíte, až keď sa vám páči.</p></details>
         <details class="qa"><summary><h3 data-i="q7">Platí sa niečo mesačne?</h3></summary><p data-i="a7">Mne nie. Platíte len doménu, asi 15 € ročne, a to priamo registrátorovi.</p></details>
       </div>
@@ -1926,11 +1961,260 @@ const VH = {   // 28.11: first screen «Плакат» (the owner chose B); the 
     vhPa: "Сайт від", vhPn: "250 €", vhPb: "із записом від 350 €"}
 };
 for (const l in VH) Object.assign(T[l], VH[l]);
+const N29 = {
+ "sk": {
+  "cta": "Bezplatná ukážka pre váš salón",
+  "h1end": "Weby s online rezerváciou pre kaderníctva, nechtové štúdiá a barberov.",
+  "vhLead": "Ukážku webu pre váš salón urobím zadarmo do 3 dní. Platíte, len ak sa vám páči.",
+  "vhK2": "Kaderníctva · nechtové štúdiá · barberi",
+  "vhPa": "Cena",
+  "vhPn": "350 €",
+  "vhPb": "jednorazovo, mesačne nič",
+  "title": "Davyd Konstantinov: weby s online rezerváciou pre salóny na Slovensku",
+  "desc": "Weby s online rezerváciou pre kaderníctva, nechtové štúdiá a barberov na Slovensku. Ukážka pre váš salón zadarmo, 350 € jednorazovo, bez mesačných poplatkov.",
+  "deal": "Web s rezerváciou 350 € · bez mesačných poplatkov · ukážka pre váš salón zadarmo",
+  "gtp": "Ukážka zadarmo do 3 dní. Hotový web do 10 dní.",
+  "priceFact": "Ukážka zadarmo do 3 dní",
+  "n_ako1p": "Názov salónu a odkaz na Instagram alebo Facebook cez formulár, WhatsApp alebo e-mail.",
+  "n_ako2p": "Do 3 dní pošlem odkaz na ukážku webu vášho salónu. Rezerváciu si sami vyskúšate na mobile.",
+  "a1": "Web s online rezerváciou stojí 350 € jednorazovo a všetko zo zoznamu je v cene. Ukážka pre váš salón je zadarmo. Mesačne mi neplatíte nič.",
+  "a5": "Bezplatnú ukážku pošlem do 3 dní od žiadosti. Hotový web do 10 dní od chvíle, keď mi pošlete služby, cenník a fotky.",
+  "n_a9": "Na ukážku stačí názov salónu a odkaz na Instagram, Facebook alebo Google Mapy. Služby a fotky si vezmem odtiaľ. Ak tam nie sú, pošlite cenník a pár fotiek.",
+  "n_st1": "Krok 1 · zadarmo",
+  "n_st2": "Krok 2 · ak sa vám páči",
+  "n_pr1t": "Ukážka pre váš salón",
+  "n_pr1e": "0 €",
+  "n_pr1a": "S názvom, službami a fotkami vášho salónu",
+  "n_pr1b": "Rezerváciu si v nej vyskúšate sami",
+  "n_pr1c": "Odkaz pošlem do 3 dní",
+  "n_pr1d": "Na mobile aj na počítači",
+  "n_pr1f": "Ak sa vám nepáči, neplatíte nič",
+  "n_pr2e": "350 €",
+  "n_pr_note": "Cena je pevná, mesačne mi neplatíte nič. Doména stojí asi 15 € ročne a platíte ju priamo registrátorovi.",
+  "qb": "Názov salónu a mesto",
+  "qn": "Instagram alebo Facebook salónu, prípadne vaša otázka",
+  "qe": "Napíšte odkaz alebo pár slov o salóne.",
+  "qL1": "Salón",
+  "qL2": "Odkaz alebo otázka",
+  "qs": "Chcem bezplatnú ukážku webu pre môj salón",
+  "n_c_p": "Napíšte názov salónu a odkaz na Instagram alebo Facebook. Do 3 dní vám pošlem ukážku vášho webu.",
+  "thankText": "Ozvem sa vám do jedného dňa. Ukážku pošlem do 3 dní.",
+  "of_k": "Cena",
+  "of_h": "Web s online rezerváciou pre váš salón",
+  "of_eur": "350 €",
+  "of_eurS": "jednorazovo, mesačne nič",
+  "of_inc": "V cene je:",
+  "of_1": "Vaše služby, cenník, fotky a mapa",
+  "of_2": "Online rezervácia: zákazník si sám vyberie službu a čas",
+  "of_3": "Rezervácie vidíte v mobile, upozornenie príde e-mailom alebo do Telegramu",
+  "of_4": "Vaša doména, web aj všetky prístupy patria vám",
+  "of_5": "Hotový do 10 dní od zaslania služieb a fotiek",
+  "of_note": "Doména stojí asi 15 € ročne a platíte ju priamo registrátorovi.",
+  "tr_h": "Bez rizika pre vás",
+  "tr_p": "Prvých klientov ešte len získavam a recenzie zatiaľ nemám. Preto riziko nesiem ja.",
+  "tr_1t": "Ukážka zadarmo do 3 dní",
+  "tr_1p": "S názvom, službami a fotkami vášho salónu. Rezerváciu si v nej vyskúšate sami na mobile.",
+  "tr_2t": "Platíte až za hotový web",
+  "tr_2p": "Ak sa vám nepáči, neplatíte nič.",
+  "tr_3t": "Bez mesačných poplatkov a provízií",
+  "tr_3p": "Za rezervácie neplatíte nikomu. Web a doména sú vaše od prvého dňa.",
+  "tr_4t": "Zmeny do 2 dní",
+  "tr_4p": "Novú cenu alebo text napíšete do WhatsAppu. Prvý mesiac zadarmo.",
+  "tr_5t": "Všetko písomne vopred",
+  "tr_5p": "Cena, termín a čo dostanete. Oficiálne na dohodu o vykonaní práce."
+ },
+ "en": {
+  "cta": "Free sample for your salon",
+  "h1end": "Websites with online booking for hair salons, nail studios and barbers.",
+  "vhLead": "I'll build a sample website for your salon for free within 3 days. You pay only if you like it.",
+  "vhK2": "Hair salons · nail studios · barbers",
+  "vhPa": "Price",
+  "vhPn": "€350",
+  "vhPb": "one-off, nothing monthly",
+  "title": "Davyd Konstantinov: websites with online booking for salons in Slovakia",
+  "desc": "Websites with online booking for hair salons, nail studios and barbers in Slovakia. A free sample for your salon, €350 one-off, no monthly fees.",
+  "deal": "Website with booking €350 · no monthly fees · free sample for your salon",
+  "gtp": "Free sample within 3 days. Finished site within 10 days.",
+  "priceFact": "Free sample within 3 days",
+  "n_ako1p": "Your salon's name and a link to its Instagram or Facebook, via the form, WhatsApp or email.",
+  "n_ako2p": "Within 3 days I send a link to a sample website for your salon. You try the booking yourself on your phone.",
+  "a1": "A website with online booking costs €350 one-off, and everything on the list is included. The sample for your salon is free. You pay me nothing monthly.",
+  "a5": "I send the free sample within 3 days of your request. The finished site within 10 days of you sending your services, prices and photos.",
+  "n_a9": "For the sample, your salon's name and a link to its Instagram, Facebook or Google Maps are enough. I take the services and photos from there. If they're not there, send your price list and a few photos.",
+  "n_st1": "Step 1 · free",
+  "n_st2": "Step 2 · if you like it",
+  "n_pr1t": "Sample for your salon",
+  "n_pr1e": "€0",
+  "n_pr1a": "With your salon's name, services and photos",
+  "n_pr1b": "You can try the booking in it yourself",
+  "n_pr1c": "I send the link within 3 days",
+  "n_pr1d": "On phone and computer",
+  "n_pr1f": "If you don't like it, you pay nothing",
+  "n_pr2e": "€350",
+  "n_pr_note": "The price is fixed, you pay me nothing monthly. The domain costs about €15 a year, paid directly to the registrar.",
+  "qb": "Salon name and city",
+  "qn": "Your salon's Instagram or Facebook, or your question",
+  "qe": "Write a link or a few words about your salon.",
+  "qL1": "Salon",
+  "qL2": "Link or question",
+  "qs": "I want a free sample website for my salon",
+  "n_c_p": "Write your salon's name and a link to its Instagram or Facebook. Within 3 days I'll send you a sample of your website.",
+  "thankText": "I'll reply within a day. The sample comes within 3 days.",
+  "of_k": "Price",
+  "of_h": "A website with online booking for your salon",
+  "of_eur": "€350",
+  "of_eurS": "one-off, nothing monthly",
+  "of_inc": "Included:",
+  "of_1": "Your services, price list, photos and map",
+  "of_2": "Online booking: clients choose the service and time themselves",
+  "of_3": "You see bookings on your phone, with a notice by email or Telegram",
+  "of_4": "Your domain, the site and all logins belong to you",
+  "of_5": "Ready within 10 days of you sending services and photos",
+  "of_note": "The domain costs about €15 a year, paid directly to the registrar.",
+  "tr_h": "No risk for you",
+  "tr_p": "I'm just getting my first clients and have no reviews yet. So I carry the risk.",
+  "tr_1t": "Free sample within 3 days",
+  "tr_1p": "With your salon's name, services and photos. You try the booking in it yourself on your phone.",
+  "tr_2t": "You pay only for the finished site",
+  "tr_2p": "If you don't like it, you pay nothing.",
+  "tr_3t": "No monthly fees or commissions",
+  "tr_3p": "You pay no one for bookings. The site and domain are yours from day one.",
+  "tr_4t": "Changes within 2 days",
+  "tr_4p": "Send a new price or text on WhatsApp. The first month is free.",
+  "tr_5t": "Everything in writing upfront",
+  "tr_5p": "Price, deadline and what you get. Officially, under a dohoda o vykonaní práce."
+ },
+ "ru": {
+  "cta": "Бесплатный образец для вашего салона",
+  "h1end": "Сайты с онлайн-записью для парикмахерских, маникюрных студий и барберов.",
+  "vhLead": "Образец сайта для вашего салона сделаю бесплатно за 3 дня. Платите, только если понравится.",
+  "vhK2": "Парикмахерские · маникюр · барберы",
+  "vhPa": "Цена",
+  "vhPn": "350 €",
+  "vhPb": "один раз, без абонплаты",
+  "title": "Давид Константинов: сайты с онлайн-записью для салонов в Словакии",
+  "desc": "Сайты с онлайн-записью для парикмахерских, маникюрных студий и барберов в Словакии. Образец для вашего салона бесплатно, 350 € один раз, без абонплаты.",
+  "deal": "Сайт с записью 350 € · без абонплаты · образец для вашего салона бесплатно",
+  "gtp": "Бесплатный образец за 3 дня. Готовый сайт за 10 дней.",
+  "priceFact": "Бесплатный образец за 3 дня",
+  "n_ako1p": "Название салона и ссылка на Instagram или Facebook: через форму, WhatsApp или почту.",
+  "n_ako2p": "За 3 дня присылаю ссылку на образец сайта вашего салона. Запись вы пробуете сами на телефоне.",
+  "a1": "Сайт с онлайн-записью стоит 350 € один раз, всё из списка входит в цену. Образец для вашего салона бесплатно. Ежемесячно вы мне ничего не платите.",
+  "a5": "Бесплатный образец пришлю за 3 дня после заявки. Готовый сайт за 10 дней с момента, когда вы пришлёте услуги, цены и фото.",
+  "n_a9": "Для образца хватит названия салона и ссылки на Instagram, Facebook или Google Карты. Услуги и фото я возьму оттуда. Если их там нет, пришлите прайс и несколько фото.",
+  "n_st1": "Шаг 1 · бесплатно",
+  "n_st2": "Шаг 2 · если понравится",
+  "n_pr1t": "Образец для вашего салона",
+  "n_pr1e": "0 €",
+  "n_pr1a": "С названием, услугами и фото вашего салона",
+  "n_pr1b": "Запись в нём можно попробовать самим",
+  "n_pr1c": "Ссылку пришлю за 3 дня",
+  "n_pr1d": "На телефоне и на компьютере",
+  "n_pr1f": "Не понравится, ничего не платите",
+  "n_pr2e": "350 €",
+  "n_pr_note": "Цена фиксированная, ежемесячно вы мне ничего не платите. Домен стоит около 15 € в год, его вы оплачиваете напрямую регистратору.",
+  "qb": "Название салона и город",
+  "qn": "Instagram или Facebook салона, или ваш вопрос",
+  "qe": "Напишите ссылку или пару слов о салоне.",
+  "qL1": "Салон",
+  "qL2": "Ссылка или вопрос",
+  "qs": "Хочу бесплатный образец сайта для моего салона",
+  "n_c_p": "Напишите название салона и ссылку на Instagram или Facebook. За 3 дня пришлю образец вашего сайта.",
+  "thankText": "Я отвечу вам в течение суток. Образец пришлю за 3 дня.",
+  "of_k": "Цена",
+  "of_h": "Сайт с онлайн-записью для вашего салона",
+  "of_eur": "350 €",
+  "of_eurS": "один раз, без абонплаты",
+  "of_inc": "В цену входит:",
+  "of_1": "Ваши услуги, прайс, фото и карта",
+  "of_2": "Онлайн-запись: клиент сам выбирает услугу и время",
+  "of_3": "Записи видны в телефоне, уведомление приходит на почту или в Telegram",
+  "of_4": "Домен, сайт и все доступы принадлежат вам",
+  "of_5": "Готово за 10 дней после того, как пришлёте услуги и фото",
+  "of_note": "Домен стоит около 15 € в год, его вы оплачиваете напрямую регистратору.",
+  "tr_h": "Без риска для вас",
+  "tr_p": "Я только набираю первых клиентов, отзывов пока нет. Поэтому риск беру на себя.",
+  "tr_1t": "Бесплатный образец за 3 дня",
+  "tr_1p": "С названием, услугами и фото вашего салона. Запись в нём можно попробовать с телефона.",
+  "tr_2t": "Платите только за готовый сайт",
+  "tr_2p": "Не понравится, ничего не платите.",
+  "tr_3t": "Без абонплаты и комиссий",
+  "tr_3p": "За записи вы никому не платите. Сайт и домен ваши с первого дня.",
+  "tr_4t": "Правки за 2 дня",
+  "tr_4p": "Новую цену или текст пишете в WhatsApp. Первый месяц бесплатно.",
+  "tr_5t": "Всё письменно заранее",
+  "tr_5p": "Цена, срок и что вы получаете. Официально, по договору dohoda o vykonaní práce."
+ },
+ "uk": {
+  "cta": "Безкоштовний зразок для вашого салону",
+  "h1end": "Сайти з онлайн-записом для перукарень, манікюрних студій і барберів.",
+  "vhLead": "Зразок сайту для вашого салону зроблю безкоштовно за 3 дні. Платите, лише якщо сподобається.",
+  "vhK2": "Перукарні · манікюр · барбери",
+  "vhPa": "Ціна",
+  "vhPn": "350 €",
+  "vhPb": "один раз, без абонплати",
+  "title": "Давид Константінов: сайти з онлайн-записом для салонів у Словаччині",
+  "desc": "Сайти з онлайн-записом для перукарень, манікюрних студій і барберів у Словаччині. Зразок для вашого салону безкоштовно, 350 € один раз, без абонплати.",
+  "deal": "Сайт із записом 350 € · без абонплати · зразок для вашого салону безкоштовно",
+  "gtp": "Безкоштовний зразок за 3 дні. Готовий сайт за 10 днів.",
+  "priceFact": "Безкоштовний зразок за 3 дні",
+  "n_ako1p": "Назва салону й посилання на Instagram або Facebook: через форму, WhatsApp або пошту.",
+  "n_ako2p": "За 3 дні надсилаю посилання на зразок сайту вашого салону. Запис ви пробуєте самі на телефоні.",
+  "a1": "Сайт з онлайн-записом коштує 350 € один раз, усе зі списку входить у ціну. Зразок для вашого салону безкоштовно. Щомісяця ви мені нічого не платите.",
+  "a5": "Безкоштовний зразок надішлю за 3 дні після заявки. Готовий сайт за 10 днів від моменту, коли ви надішлете послуги, ціни й фото.",
+  "n_a9": "Для зразка досить назви салону й посилання на Instagram, Facebook або Google Карти. Послуги й фото я візьму звідти. Якщо їх там немає, надішліть прайс і кілька фото.",
+  "n_st1": "Крок 1 · безкоштовно",
+  "n_st2": "Крок 2 · якщо сподобається",
+  "n_pr1t": "Зразок для вашого салону",
+  "n_pr1e": "0 €",
+  "n_pr1a": "З назвою, послугами й фото вашого салону",
+  "n_pr1b": "Запис у ньому можна спробувати самим",
+  "n_pr1c": "Посилання надішлю за 3 дні",
+  "n_pr1d": "На телефоні й на комп’ютері",
+  "n_pr1f": "Не сподобається, нічого не платите",
+  "n_pr2e": "350 €",
+  "n_pr_note": "Ціна фіксована, щомісяця ви мені нічого не платите. Домен коштує близько 15 € на рік, його ви оплачуєте напряму реєстратору.",
+  "qb": "Назва салону й місто",
+  "qn": "Instagram або Facebook салону, або ваше питання",
+  "qe": "Напишіть посилання або кілька слів про салон.",
+  "qL1": "Салон",
+  "qL2": "Посилання або питання",
+  "qs": "Хочу безкоштовний зразок сайту для мого салону",
+  "n_c_p": "Напишіть назву салону й посилання на Instagram або Facebook. За 3 дні надішлю зразок вашого сайту.",
+  "thankText": "Я відповім вам протягом доби. Зразок надішлю за 3 дні.",
+  "of_k": "Ціна",
+  "of_h": "Сайт з онлайн-записом для вашого салону",
+  "of_eur": "350 €",
+  "of_eurS": "один раз, без абонплати",
+  "of_inc": "У ціну входить:",
+  "of_1": "Ваші послуги, прайс, фото й карта",
+  "of_2": "Онлайн-запис: клієнт сам обирає послугу й час",
+  "of_3": "Записи видно в телефоні, сповіщення приходить на пошту або в Telegram",
+  "of_4": "Домен, сайт і всі доступи належать вам",
+  "of_5": "Готово за 10 днів після того, як надішлете послуги й фото",
+  "of_note": "Домен коштує близько 15 € на рік, його ви оплачуєте напряму реєстратору.",
+  "tr_h": "Без ризику для вас",
+  "tr_p": "Я тільки набираю перших клієнтів, відгуків поки немає. Тому ризик беру на себе.",
+  "tr_1t": "Безкоштовний зразок за 3 дні",
+  "tr_1p": "З назвою, послугами й фото вашого салону. Запис у ньому можна спробувати з телефона.",
+  "tr_2t": "Платите лише за готовий сайт",
+  "tr_2p": "Не сподобається, нічого не платите.",
+  "tr_3t": "Без абонплати й комісій",
+  "tr_3p": "За записи ви нікому не платите. Сайт і домен ваші з першого дня.",
+  "tr_4t": "Правки за 2 дні",
+  "tr_4p": "Нову ціну чи текст пишете у WhatsApp. Перший місяць безкоштовно.",
+  "tr_5t": "Усе письмово заздалегідь",
+  "tr_5p": "Ціна, термін і що ви отримуєте. Офіційно, за договором dohoda o vykonaní práce."
+ }
+};   // 29.11: one price 350 €, free sample for the salon, honest trust block
+for (const l in N29) Object.assign(T[l], N29[l]);
 const translations = [...document.querySelectorAll('[data-i]')];
 const form = document.getElementById('qf');
 const businessField = document.getElementById('qb');
 const needField = document.getElementById('qn');
 const contactField = document.getElementById('qk');
+const sampleField = document.getElementById('qs');
+const businessOut = () => (sampleField && sampleField.checked ? 'ОБРАЗЕЦ · ' : '') + businessField.value.trim();   // 29.11: a sample request is marked in the Gmail subject
 const sendButton = document.getElementById('send');
 const thanks = document.querySelector('.thanks');
 const sendError = form ? form.querySelector('.send-error') : {hidden: true};
@@ -1943,7 +2227,7 @@ function whatsappUrl(message) {
 
 function messageFromFields() {
   const t = T[currentLanguage()];
-  return [t.wat, businessField.value.trim() && t.qL1 + ': ' + businessField.value.trim(),
+  return [t.wat, sampleField && sampleField.checked && t.qs, businessField.value.trim() && t.qL1 + ': ' + businessField.value.trim(),
     t.qL2 + ': ' + needField.value.trim(), contactField.value.trim() && t.qL3 + ': ' + contactField.value.trim()]
     .filter(Boolean).join('\n');
 }
@@ -2059,7 +2343,7 @@ form && form.addEventListener('submit', async event => {
       const g = await fetch(GOOGLE_FORM_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ need: needField.value.trim(), contact: contactField.value.trim(), business: businessField.value.trim(), lang: l })
+        body: JSON.stringify({ need: needField.value.trim(), contact: contactField.value.trim(), business: businessOut(), lang: l })
       });
       const gd = await g.json();
       if (gd.ok === true) { showThanks(); return; }
@@ -2068,11 +2352,11 @@ form && form.addEventListener('submit', async event => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({
-        _subject: 'Новая заявка с сайта' + (businessField.value.trim() ? ': ' + businessField.value.trim().slice(0, 60) : ''),
+        _subject: 'Новая заявка с сайта' + (businessOut() ? ': ' + businessOut().slice(0, 60) : ''),
         _template: 'box', _captcha: 'false',
         'Что нужно': needField.value.trim(),
         'Как связаться': contactField.value.trim(),
-        'Чем занимается': businessField.value.trim() || 'не написал',
+        'Чем занимается': businessOut() || 'не написал',
         'Язык сайта': { sk: 'словацкий', en: 'английский', ru: 'русский', uk: 'украинский' }[l] || l,
         _honey: honey
       })
