@@ -32,7 +32,7 @@
 
 /* team */
 .person{padding:clamp(56px,10vh,130px) 0;scroll-margin-top:72px}
-.pr{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,110px);align-items:center}
+.wrap.pr{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,110px);align-items:center}
 .person.flip .pp{order:2}
 .pp{aspect-ratio:4/5;border-radius:999px 999px 6px 6px;overflow:hidden;background:var(--sand);max-height:86svh;width:100%;justify-self:center}
 .person h2{font-size:clamp(4.4rem,10vw,10rem);margin-bottom:22px;max-width:none}
@@ -94,7 +94,7 @@
 
 @media(max-width:1099px){.pick{grid-template-columns:1fr 1fr}}
 @media(max-width:899px){
- .phero,.sv,.svc.flip .sv,.pr,.kgrid,.mng{grid-template-columns:1fr}
+ .phero,.sv,.svc.flip .sv,.wrap.pr,.kgrid,.mng{grid-template-columns:1fr}
  .svc.flip .sv-ph,.person.flip .pp{order:0}
  .sv-ph{max-height:none;aspect-ratio:5/4}
  .pp{max-width:440px}

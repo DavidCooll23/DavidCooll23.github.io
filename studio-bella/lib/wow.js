@@ -170,7 +170,7 @@
 
   // 8. highlight statement
   $$('[data-highlight]').forEach(el => {
-    const words = el.textContent.trim().split(/\s+/);
+    const words = el.textContent.trim().split(/[ \t\r\n]+/);  // not \s: a non-breaking space ("350 €") must stay inside one word
     el.setAttribute('aria-label', el.textContent.trim());
     el.innerHTML = words.map(w => `<span class="wow-w" aria-hidden="true">${w}</span>`).join(' ');
     gsap.to($$('.wow-w', el), { opacity: 1, stagger: 0.1, ease: 'none',
