@@ -444,7 +444,7 @@ Object.assign(T.en,{"faqh": "Frequently asked questions", "q1": "Do I pay in adv
 Object.assign(T.sk,{"jcar": ", osobné auto", "qed": "SUV, dodávka alebo uskladnenie? Upraviť výpočet ↓"});Object.assign(T.uk,{"jcar": ", легкове авто", "qed": "SUV, фургон чи зберігання? Змінити розрахунок ↓"});Object.assign(T.ru,{"jcar": ", легковая", "qed": "SUV, бус или хранение? Изменить расчёт ↓"});Object.assign(T.en,{"jcar": ", passenger car", "qed": "SUV, van or storage? Adjust the quote ↓"});Object.assign(T.sk,{"backs": "Davyd Konstantinov", "wantb": "Chcem takýto web"});Object.assign(T.uk,{"backs": "Давид Константінов", "wantb": "Хочу такий сайт"});Object.assign(T.ru,{"backs": "Давид Константинов", "wantb": "Хочу такой сайт"});Object.assign(T.en,{"backs": "Davyd Konstantinov", "wantb": "I want a site like this"});
 let cur='sk',day=null,slot=null;
 const fmt=(s,o)=>s.replace(/\{(\w)\}/g,(_,k)=>o[k]);
-const eur=n=>cur==='en'?'€'+n:n+' €';
+const eur=n=>cur==='en'?'€'+n:n+' €';
 function quote(){
   const job=calc.job.value,rim=+calc.rim.value,suv=calc.car.value==='suv',st=calc.store.checked;
   let p=job==='swap'?(suv?28:20):MOUNT[rim]+(suv?10:0);if(st)p+=25;

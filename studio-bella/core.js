@@ -147,7 +147,7 @@ const LOC={sk:'sk-SK',uk:'uk-UA',ru:'ru-RU',en:'en-GB'};
 const DAYF={sk:{weekday:'long',day:'numeric',month:'numeric'},uk:{weekday:'long',day:'numeric',month:'long'},ru:{weekday:'long',day:'numeric',month:'long'},en:{weekday:'long',day:'numeric',month:'long'}};
 const fmtDay=(day,l,o)=>new Intl.DateTimeFormat(LOC[l]||'sk-SK',{...(o||DAYF[l]||DAYF.sk),timeZone:'UTC'}).format(D2(day));
 const fmtDate=(day,l)=>{const [y,m,d]=day.split('-').map(Number);return l==='en'?`${d}/${m}/${y}`:l==='sk'?`${d}. ${m}. ${y}`:`${String(d).padStart(2,'0')}.${String(m).padStart(2,'0')}.${y}`};
-const price=(p,l)=>l==='en'?'€'+p:p+' €';
+const price=(p,l)=>l==='en'?'€'+p:p+' €';
 const MIN={sk:'min',uk:'хв',ru:'мин',en:'min'};
 const dur=(m,l)=>m+' '+(MIN[l]||'min');
 const svcName=(db,id,l)=>{const s=svcById(db,id);return s?(s.name[l]||s.name.sk):id};
