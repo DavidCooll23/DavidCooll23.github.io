@@ -694,6 +694,11 @@ footer .sig i{display:inline-block;font-style:normal}
 .of-list li::before{content:"✓";position:absolute;left:0;color:#f6df45;font-weight:700}
 .of-note{margin:20px 0 0;font-size:14px;color:#9c9eae}
 .of-honest{margin:14px 0 0;max-width:46ch;color:#b9bbc9;font-size:clamp(16px,1.2vw,19px);line-height:1.45}
+.of-rev{margin:clamp(18px,2vw,30px) 0 0;padding:clamp(18px,2vw,30px);border-radius:clamp(14px,1.4vw,22px);background:#14151f;border:1px solid #ffffff1f}
+.of-rev blockquote{margin:0;font:400 clamp(16px,1.2vw,20px)/1.5 var(--sans);color:#e6e7ee}
+.of-rev figcaption{margin-top:14px;font-size:14px;color:#9c9eae}
+.of-rev figcaption b{color:#f6df45;font-weight:600}
+.of-rev a{color:#8f97ff}
 .of-steps{list-style:none;counter-reset:of;margin:clamp(20px,2.4vw,36px) 0 0;padding:0;display:grid;gap:0}
 .of-steps li{counter-increment:of;display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:16px 0;border-top:1px solid #ffffff1f}
 .of-steps li::before{content:counter(of,decimal-leading-zero);grid-row:span 2;font:500 13px/1.7 var(--mono);color:#8f97ff}
@@ -881,7 +886,7 @@ sa objedná</span> <b data-i="vhH1b">sám.</b></h1>
   </div>
   <div class="of-trust" data-reveal>
     <h2 data-i="tr_h">Bez rizika pre vás</h2>
-    <p class="of-honest" data-i="tr_p">Prvých klientov ešte len získavam a recenzie zatiaľ nemám. Preto riziko nesiem ja.</p>
+    <figure class="of-rev"><blockquote data-i="tr_p">„Bola som príjemne prekvapená, ako rýchlo, presne a profesionálne ste všetko urobili. Vzali ste na seba riešenie všetkých otázok a nenútili ste ma ponárať sa do detailov. Teraz sme vaši fanúšikovia a určite sa na vás opäť obrátime.“</blockquote><figcaption><b>HB Studio</b> · <span data-i="rv_who">štúdio opaľovania, Bratislava · preložené z ruštiny</span> · <a href="https://hbstudio.sk" target="_blank" rel="noopener">hbstudio.sk</a></figcaption></figure>
     <ol class="of-steps"><li><b data-i="tr_1t">Ukážka zadarmo do 3 dní</b><span data-i="tr_1p">S názvom, službami a fotkami vášho salónu. Rezerváciu si v nej vyskúšate sami na mobile.</span></li><li><b data-i="tr_2t">Platíte až za hotový web</b><span data-i="tr_2p">Ak sa vám nepáči, neplatíte nič.</span></li><li><b data-i="tr_3t">Bez mesačných poplatkov a provízií</b><span data-i="tr_3p">Za rezervácie neplatíte nikomu. Web a doména sú vaše od prvého dňa.</span></li><li><b data-i="tr_4t">Zmeny do 2 dní</b><span data-i="tr_4p">Novú cenu alebo text napíšete do WhatsAppu. Prvý mesiac zadarmo.</span></li><li><b data-i="tr_5t">Všetko písomne vopred</b><span data-i="tr_5p">Cena, termín a čo dostanete. Oficiálne, na písomnú zmluvu.</span></li></ol>
     <p class="of-cta"><a class="btn main arrow" href="kontakt.html#qf" data-write data-magnetic data-roll><span data-i="cta">Bezplatná ukážka pre váš salón</span></a></p>
   </div>
@@ -2102,7 +2107,8 @@ const N29 = {
   "of_5": "Hotový do 10 dní od zaslania služieb a fotiek",
   "of_note": "Doména stojí asi 15 € ročne a platíte ju priamo registrátorovi.",
   "tr_h": "Bez rizika pre vás",
-  "tr_p": "Prvých klientov ešte len získavam a recenzie zatiaľ nemám. Preto riziko nesiem ja.",
+  "tr_p": "„Bola som príjemne prekvapená, ako rýchlo, presne a profesionálne ste všetko urobili. Vzali ste na seba riešenie všetkých otázok a nenútili ste ma ponárať sa do detailov. Teraz sme vaši fanúšikovia a určite sa na vás opäť obrátime.“",
+  "rv_who": "štúdio opaľovania, Bratislava · preložené z ruštiny",
   "tr_1t": "Ukážka zadarmo do 3 dní",
   "tr_1p": "S názvom, službami a fotkami vášho salónu. Rezerváciu si v nej vyskúšate sami na mobile.",
   "tr_2t": "Platíte až za hotový web",
@@ -2163,7 +2169,8 @@ const N29 = {
   "of_5": "Ready within 10 days of you sending services and photos",
   "of_note": "The domain costs about €15 a year, paid directly to the registrar.",
   "tr_h": "No risk for you",
-  "tr_p": "I'm just getting my first clients and have no reviews yet. So I carry the risk.",
+  "tr_p": "“I was pleasantly surprised by how quickly, clearly and professionally you did everything. You took care of every question and never made me dig into the details. We are your fans now and will definitely come back.”",
+  "rv_who": "tanning studio, Bratislava · translated from Russian",
   "tr_1t": "Free sample within 3 days",
   "tr_1p": "With your salon's name, services and photos. You try the booking in it yourself on your phone.",
   "tr_2t": "You pay only for the finished site",
@@ -2224,7 +2231,8 @@ const N29 = {
   "of_5": "Готово за 10 дней после того, как пришлёте услуги и фото",
   "of_note": "Домен стоит около 15 € в год, его вы оплачиваете напрямую регистратору.",
   "tr_h": "Без риска для вас",
-  "tr_p": "Я только набираю первых клиентов, отзывов пока нет. Поэтому риск беру на себя.",
+  "tr_p": "«Я была приятно удивлена тем, насколько быстро, чётко и профессионально вы всё выполнили. Вы взяли на себя решение всех вопросов, не заставляя меня погружаться в детали. Теперь мы ваши поклонники и обязательно будем обращаться к вам снова.»",
+  "rv_who": "студия загара, Братислава",
   "tr_1t": "Бесплатный образец за 3 дня",
   "tr_1p": "С названием, услугами и фото вашего салона. Запись в нём можно попробовать с телефона.",
   "tr_2t": "Платите только за готовый сайт",
@@ -2285,7 +2293,8 @@ const N29 = {
   "of_5": "Готово за 10 днів після того, як надішлете послуги й фото",
   "of_note": "Домен коштує близько 15 € на рік, його ви оплачуєте напряму реєстратору.",
   "tr_h": "Без ризику для вас",
-  "tr_p": "Я тільки набираю перших клієнтів, відгуків поки немає. Тому ризик беру на себе.",
+  "tr_p": "«Я була приємно здивована тим, наскільки швидко, чітко й професійно ви все виконали. Ви взяли на себе вирішення всіх питань, не змушуючи мене заглиблюватися в деталі. Тепер ми ваші шанувальники й обов’язково звертатимемося до вас знову.»",
+  "rv_who": "студія засмаги, Братислава · переклад з російської",
   "tr_1t": "Безкоштовний зразок за 3 дні",
   "tr_1p": "З назвою, послугами й фото вашого салону. Запис у ньому можна спробувати з телефона.",
   "tr_2t": "Платите лише за готовий сайт",
