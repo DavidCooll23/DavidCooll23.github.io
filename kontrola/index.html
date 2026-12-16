@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-iClEaxtCVO49pMTi1DHOSB1uxR/j0GaupgnE/LV7rkk='; style-src 'sha256-+v+p8Il5+DZPmW5/MrQhwCvAPxHG1mlcjUS2/VKAGOo='; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Kontrola pred spustením WordPress webu – interaktívny zoznam</title>
+<meta name="description" content="Bezplatný interaktívny zoznam 47 bodov, ktoré sa oplatí skontrolovať pred spustením WordPress webu. Postup sa ukladá iba vo vašom prehliadači, výsledok si stiahnete alebo vytlačíte.">
+<link rel="canonical" href="https://konstantinov.sk/kontrola/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://konstantinov.sk/kontrola/">
+<meta property="og:title" content="Kontrola pred spustením WordPress webu">
+<meta property="og:description" content="47 bodov v 8 oblastiach: obsah, mobil, formuláre, SEO, rýchlosť, bezpečnosť, právne náležitosti a deň spustenia. Bez registrácie.">
+<meta property="og:image" content="https://konstantinov.sk/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%232b35c4'/%3E%3Ctext x='16' y='22' font-family='Segoe UI,Arial' font-weight='700' font-size='16' text-anchor='middle' fill='white'%3EDK%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight-sk-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0104-0107,U+010C-010F,U+0118-011B,U+0139-013E,U+0141-0144,U+0147-0148,U+0150-0151,U+0154-0155,U+0158-0161,U+0164-0165,U+016E-0171,U+0179-017E}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight-latin-500-normal.woff2) format("woff2");font-weight:500 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight-sk-500.woff2) format("woff2");font-weight:500 700;font-display:swap;unicode-range:U+0104-0107,U+010C-010F,U+0118-011B,U+0139-013E,U+0141-0144,U+0147-0148,U+0150-0151,U+0154-0155,U+0158-0161,U+0164-0165,U+016E-0171,U+0179-017E}
+@font-face{font-family:"Plex Mono";src:url(../fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF}
+
+:root{color-scheme:dark;--paper:#0a0a0f;--ink:#f2f2f6;--muted:#9c9eae;--soft:#b9bbc9;--rule:#ffffff1f;--night:#14151f;--blue:#2b35c4;--blue-t:#8f97ff;--deep:#141a63;--marker:#f6df45;
+  --sans:"Inter Tight",Arial,sans-serif;--mono:"Plex Mono",Consolas,monospace;--pad:max(18px,3.5vw);--r:clamp(18px,2.2vw,30px);--head:64px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 20px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--sans);overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70% 55% at 78% -8%,#2b35c466,#0000 70%),radial-gradient(50% 40% at 0% 30%,#141a6359,#0000 70%)}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+::selection{background:var(--marker);color:#0d0d0d}
+:focus-visible{outline:2px solid var(--marker);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-80px;z-index:30;padding:12px 18px;border-radius:6px;background:var(--marker);color:#0d0d0d;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(100%,1280px);margin-inline:auto;padding-inline:var(--pad)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:20;background:#0a0a0fe8;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff14}
+.top__in{display:flex;align-items:center;gap:14px;min-height:var(--head)}
+.brand{display:flex;align-items:center;gap:12px;min-width:44px;min-height:44px;margin-right:auto;text-decoration:none;font-weight:500;letter-spacing:-.01em}
+.monogram{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:4px;background:var(--ink);color:#0a0a0f;font:500 15px/1 var(--sans);letter-spacing:-.05em}
+.hcount{color:var(--muted);font-size:14px}
+.top nav{display:flex;align-items:center;gap:6px}
+.navlink{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;color:var(--soft);font-size:15px;font-weight:500;text-decoration:none}
+.navlink:hover{color:#fff;background:#ffffff12}
+.hbar{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--marker);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s ease}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 22px;border:1px solid #ffffff47;border-radius:6px;background:transparent;color:var(--ink);
+  font:600 15px/1.3 var(--sans);text-align:center;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#0a0a0f}
+.btn.main{background:var(--marker);border-color:var(--marker);color:#0d0d0d}
+.btn.main:hover{background:#fff;border-color:#fff}
+.btn.small{min-height:44px;padding:8px 16px}
+.btn.quiet{border-color:#0000;color:var(--muted)}
+.btn.quiet:hover{background:#ffffff12;border-color:#0000;color:#fff}
+.btn.warn{border-color:var(--marker);color:var(--marker)}
+
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(40px,6vw,104px) clamp(28px,3.4vw,56px)}
+.kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px;color:#a9acc6;font:600 13px/1 var(--sans);letter-spacing:.02em}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--marker)}
+h1{max-width:17ch;font-weight:500;font-size:clamp(36px,5.6vw,84px);line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--blue-t)}
+.lead{max-width:56ch;margin-top:clamp(18px,1.8vw,28px);color:var(--soft);font-size:clamp(18px,1.45vw,22px);line-height:1.5}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:clamp(22px,2.2vw,34px);padding-top:clamp(18px,1.8vw,26px);border-top:1px solid var(--rule);color:var(--soft);font-size:15px}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--marker)}
+.facts b{color:#fff;font-weight:500}
+
+/* ---------- layout ---------- */
+.grid{display:grid;gap:clamp(16px,2vw,28px);padding-bottom:clamp(48px,6vw,110px)}
+.card{border-radius:var(--r);background:#ffffff09;box-shadow:inset 0 0 0 1px #ffffff17}
+.side{align-self:start}
+.panel{padding:clamp(18px,2vw,28px)}
+.meter{display:flex;align-items:center;gap:18px}
+.ring{position:relative;flex:none;width:104px;height:104px}
+.ring svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .track{stroke:#ffffff1a}
+.ring .fill{stroke:var(--marker);stroke-linecap:round;stroke-dasharray:326.73;stroke-dashoffset:326.73;transition:stroke-dashoffset .45s ease}
+.ring__n{position:absolute;inset:0;display:grid;place-items:center;font:400 21px/1 var(--mono);letter-spacing:-.04em}
+.meter__t{font-size:20px;font-weight:500;line-height:1.25;letter-spacing:-.01em}
+.meter__s{margin-top:4px;color:var(--muted);font-size:14px;line-height:1.4}
+.toc{display:grid;gap:2px;margin-top:18px;padding-top:14px;border-top:1px solid var(--rule)}
+.toc a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:6px 10px;margin-inline:-10px;border-radius:8px;color:var(--soft);font-size:15px;text-decoration:none}
+.toc a:hover{background:#ffffff0f;color:#fff}
+.toc span{color:var(--muted);font-size:13px}
+.toc a.is-done span{color:var(--marker)}
+.side .btn{width:100%;margin-top:14px}
+
+/* ---------- sections ---------- */
+.list{display:grid;gap:clamp(16px,2vw,28px);min-width:0}
+.sec{padding:clamp(18px,2.2vw,34px) clamp(10px,1.6vw,26px) clamp(10px,1.4vw,22px)}
+.sec__h{display:flex;align-items:baseline;gap:14px;padding:0 clamp(8px,.8vw,12px) clamp(12px,1.2vw,18px);border-bottom:1px solid var(--rule)}
+.sec__n{color:var(--blue-t);font-size:14px}
+.sec h2{flex:1;min-width:0;font-weight:500;font-size:clamp(23px,2.3vw,34px);line-height:1.12;letter-spacing:-.02em}
+.sec__c{flex:none;padding:5px 10px;border-radius:99px;box-shadow:inset 0 0 0 1px #ffffff2e;color:var(--soft);font-size:13px;line-height:1.2;transition:background .2s,color .2s}
+.sec.is-done .sec__c{background:var(--marker);box-shadow:none;color:#0d0d0d}
+.sec__note{padding:12px clamp(8px,.8vw,12px) 0;color:var(--muted);font-size:14px}
+.items{padding-top:6px}
+.it{position:relative;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:16px;row-gap:3px;padding:14px clamp(8px,.8vw,12px);border-radius:14px;transition:background .15s}
+.it:hover{background:#ffffff0a}
+.it+.it::before{content:"";position:absolute;left:clamp(8px,.8vw,12px);right:clamp(8px,.8vw,12px);top:0;height:1px;background:#ffffff12}
+.it input{grid-row:1/3;position:relative;z-index:1;-webkit-appearance:none;appearance:none;display:grid;place-content:center;width:28px;height:28px;margin:0;border:1.5px solid #ffffff73;border-radius:8px;background:#ffffff0d;cursor:pointer;transition:background .15s,border-color .15s}
+.it input::after{content:"";width:7px;height:13px;margin-top:-3px;border:solid #0d0d0d;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .15s}
+.it input:checked{background:var(--marker);border-color:var(--marker)}
+.it input:checked::after{transform:rotate(45deg) scale(1)}
+.it label{font-size:clamp(17px,1.25vw,19px);font-weight:500;line-height:1.35;letter-spacing:-.005em;cursor:pointer;transition:color .15s}
+.it label::after{content:"";position:absolute;inset:0;border-radius:14px}
+.it p{grid-column:2;color:var(--muted);font-size:15px;line-height:1.5}
+.it input:checked~label{color:var(--muted)}
+
+/* ---------- export ---------- */
+.out{padding:clamp(20px,2.4vw,38px)}
+.out h2,.cta h2{font-weight:500;font-size:clamp(23px,2.3vw,34px);line-height:1.12;letter-spacing:-.02em}
+.out__lead{max-width:60ch;margin-top:10px;color:var(--soft)}
+.fields{display:grid;gap:16px;margin-top:22px}
+.field label{display:block;margin-bottom:8px;font-size:15px;font-weight:500}
+.field input,.field textarea{display:block;width:100%;padding:13px 14px;border:1px solid #ffffff8c;border-radius:8px;background:#ffffff14;color:var(--ink);font:400 16px/1.45 var(--sans)}
+.field textarea{min-height:120px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#9c9eae}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.status{min-height:24px;margin-top:14px;color:var(--marker);font-size:15px}
+.fine{margin-top:6px;color:var(--muted);font-size:14px}
+.cta{display:grid;gap:18px;padding:clamp(24px,3vw,48px);background:radial-gradient(90% 140% at 90% 0%,#2b35c4,#141a63 55%,#0d1040);box-shadow:none}
+.cta p{max-width:52ch;margin-top:10px;color:#d5d7ea}
+.cta .acts{margin-top:0}
+.cta .btn:not(.main){border-color:#ffffff73}
+[hidden]{display:none!important}
+.print-only{display:none}
+
+footer{background:var(--night);border-top:1px solid #ffffff12}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding-block:22px;color:var(--muted);font-size:14px}
+.foot span{margin-right:auto}
+.foot a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;color:var(--soft);text-decoration:none}
+.foot a:hover{color:#fff;text-decoration:underline}
+
+@media(min-width:980px){
+  .grid{grid-template-columns:minmax(300px,348px) minmax(0,1fr);align-items:start}
+  .side{position:sticky;top:calc(var(--head) + 20px);max-height:calc(100vh - var(--head) - 40px);overflow:auto}
+  .cta{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .hcount{display:none}
+}
+@media(max-width:979px){
+  .toc{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  .brand b{display:none}
+  .navlink{padding:0 10px}
+  .toc{grid-template-columns:1fr}
+  .ring{width:88px;height:88px}
+  .ring__n{font-size:18px}
+  .it{column-gap:13px}
+  .acts .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media(forced-colors:active){
+  .it input{-webkit-appearance:auto;appearance:auto}
+  .it input::after{content:none}
+  .ring .fill{stroke:Highlight}
+  .hbar{background:Highlight}
+  .card,.btn{border:1px solid CanvasText}
+}
+@media print{
+  :root{color-scheme:light;--ink:#000;--muted:#333;--soft:#222;--rule:#bbb;--blue-t:#000}
+  *,*::before,*::after{transition:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  body::before,.top,.skip,.side,.out,.cta,footer,.facts{display:none!important}
+  .print-only{display:block;margin-top:10pt;font-size:11pt;white-space:pre-wrap}
+  .hero{padding:0 0 10pt}
+  h1{max-width:none;font-size:22pt}
+  .lead{display:none}
+  .kicker{color:#333}
+  .grid{display:block;padding:0}
+  .card{background:none;box-shadow:none;border-radius:0}
+  .sec{padding:10pt 0 0;break-inside:auto}
+  .sec__h{break-after:avoid;border-color:#000}
+  .sec__c,.sec.is-done .sec__c{background:none;box-shadow:none;color:#000}
+  .it{padding:5pt 0;break-inside:avoid}
+  .it+.it::before{background:#ccc;left:0;right:0}
+  .it input{width:14pt;height:14pt;border:1.2pt solid #000;border-radius:2pt;background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .it input::after{border-color:#000;width:4pt;height:8pt;border-width:0 1.6pt 1.6pt 0}
+  .it label,.it input:checked~label{color:#000;font-size:11pt}
+  .it p{color:#333;font-size:9.5pt}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#zoznam">Preskočiť na zoznam</a>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="../index.html" aria-label="DK Davyd Konstantinov – domovská stránka"><span class="monogram" aria-hidden="true">DK</span><b>Davyd Konstantinov</b></a>
+    <span class="hcount mono" id="hcount" aria-hidden="true">0/47</span>
+    <nav aria-label="Hlavná navigácia">
+      <a class="navlink" href="../index.html">Domov</a>
+      <a class="btn main small" href="../kontakt.html">Kontakt</a>
+    </nav>
+  </div>
+  <div class="hbar" id="hbar" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <p class="kicker"><i aria-hidden="true"></i>Bezplatný nástroj · WordPress</p>
+    <h1>Kontrola pred <em>spustením</em> webu</h1>
+    <p class="lead">Prejdite si zoznam bod po bode, skôr než web uvidia zákazníci. Odškrtnuté položky si prehliadač pamätá, takže môžete pokračovať zajtra. Na konci si výsledok stiahnete alebo vytlačíte.</p>
+    <ul class="facts">
+      <li><b id="f-total">47</b> bodov</li>
+      <li><b id="f-sec">8</b> oblastí</li>
+      <li>Bez registrácie</li>
+      <li>Nič sa nikam neodosiela</li>
+    </ul>
+    <div class="print-only" id="tlac" aria-hidden="true"></div>
+  </div>
+
+  <div class="wrap grid">
+    <aside class="side card panel" aria-label="Postup">
+      <div class="meter">
+        <div class="ring" aria-hidden="true">
+          <svg viewBox="0 0 120 120" focusable="false"><circle class="track" cx="60" cy="60" r="52"/><circle class="fill" id="ring" cx="60" cy="60" r="52"/></svg>
+          <span class="ring__n" id="pct">0 %</span>
+        </div>
+        <div>
+          <p class="meter__t" id="pocet" role="progressbar" aria-label="Postup kontroly" aria-valuemin="0" aria-valuemax="47" aria-valuenow="0" aria-valuetext="Hotovo 0 z 47">Hotovo 0 z 47</p>
+          <p class="meter__s" id="ulozenie">Postup sa ukladá iba v tomto prehliadači.</p>
+        </div>
+      </div>
+      <nav aria-label="Oblasti kontroly">
+        <ol class="toc">
+          <li><a href="#obsah" data-nav="obsah">Obsah a texty <span class="mono">0/6</span></a></li>
+          <li><a href="#mobil" data-nav="mobil">Mobil a zobrazenie <span class="mono">0/6</span></a></li>
+          <li><a href="#formulare" data-nav="formulare">Formuláre a e‑maily <span class="mono">0/6</span></a></li>
+          <li><a href="#seo" data-nav="seo">SEO a meranie <span class="mono">0/7</span></a></li>
+          <li><a href="#rychlost" data-nav="rychlost">Rýchlosť <span class="mono">0/5</span></a></li>
+          <li><a href="#bezpecnost" data-nav="bezpecnost">Bezpečnosť a zálohy <span class="mono">0/6</span></a></li>
+          <li><a href="#pravo" data-nav="pravo">Právne náležitosti <span class="mono">0/5</span></a></li>
+          <li><a href="#spustenie" data-nav="spustenie">Deň spustenia <span class="mono">0/6</span></a></li>
+        </ol>
+      </nav>
+      <a class="btn small" href="#export">Poznámky a export</a>
+    </aside>
+
+    <div class="list" id="zoznam">
+
+      <section class="sec card" id="obsah" data-section aria-labelledby="h-obsah">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">01</span><h2 id="h-obsah">Obsah a texty</h2><span class="sec__c mono" data-count>0/6</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="ob-1" aria-describedby="ob-1-d"><label for="ob-1">Vzorový obsah je preč</label><p id="ob-1-d">Lorem ipsum, „Hello world“, ukážková stránka a skúšobné príspevky sú zmazané.</p></li>
+          <li class="it"><input type="checkbox" id="ob-2" aria-describedby="ob-2-d"><label for="ob-2">Kontaktné údaje sú správne</label><p id="ob-2-d">Telefón, e‑mail, adresa a otváracie hodiny sedia na každej stránke aj v pätičke.</p></li>
+          <li class="it"><input type="checkbox" id="ob-3" aria-describedby="ob-3-d"><label for="ob-3">Všetky odkazy a tlačidlá fungujú</label><p id="ob-3-d">Preklikajte menu, pätičku a každé tlačidlo. Žiadny odkaz nevedie na testovaciu doménu.</p></li>
+          <li class="it"><input type="checkbox" id="ob-4" aria-describedby="ob-4-d"><label for="ob-4">Stránka 404 pomôže návštevníkovi</label><p id="ob-4-d">Neexistujúca adresa ukáže zrozumiteľnú správu a cestu späť na web.</p></li>
+          <li class="it"><input type="checkbox" id="ob-5" aria-describedby="ob-5-d"><label for="ob-5">Texty čítal ešte niekto druhý</label><p id="ob-5-d">Nadpisy, ceny a mená sú bez preklepov a s úplnou diakritikou.</p></li>
+          <li class="it"><input type="checkbox" id="ob-6" aria-describedby="ob-6-d"><label for="ob-6">Ikona a názov webu sú vaše</label><p id="ob-6-d">V karte prehliadača je vlastná ikona a v časti Nastavenia › Všeobecné správny názov a popis.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="mobil" data-section aria-labelledby="h-mobil">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">02</span><h2 id="h-mobil">Mobil a zobrazenie</h2><span class="sec__c mono" data-count>0/6</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="mo-1" aria-describedby="mo-1-d"><label for="mo-1">Web sa dá čítať na úzkom telefóne</label><p id="mo-1-d">Pri šírke 360 px sa žiadna stránka neposúva do strán a text netreba zväčšovať.</p></li>
+          <li class="it"><input type="checkbox" id="mo-2" aria-describedby="mo-2-d"><label for="mo-2">Mobilné menu funguje</label><p id="mo-2-d">Otvára sa, zatvára a každá položka sa dá pohodlne trafiť prstom.</p></li>
+          <li class="it"><input type="checkbox" id="mo-3" aria-describedby="mo-3-d"><label for="mo-3">Tlačidlá sú dosť veľké</label><p id="mo-3-d">Dotyková plocha má aspoň 44 × 44 px a nie je nalepená na susedný odkaz.</p></li>
+          <li class="it"><input type="checkbox" id="mo-4" aria-describedby="mo-4-d"><label for="mo-4">Obrázky nie sú orezané ani roztiahnuté</label><p id="mo-4-d">Skontrolujte úvodný obrázok, galérie a logá na mobile aj na tablete.</p></li>
+          <li class="it"><input type="checkbox" id="mo-5" aria-describedby="mo-5-d"><label for="mo-5">Web vyzerá rovnako vo viacerých prehliadačoch</label><p id="mo-5-d">Chrome, Safari na iPhone, Firefox a Edge.</p></li>
+          <li class="it"><input type="checkbox" id="mo-6" aria-describedby="mo-6-d"><label for="mo-6">Web sa dá ovládať klávesnicou</label><p id="mo-6-d">Klávesom Tab prejdete celú stránku, vidíte, kde práve ste, a text je dostatočne kontrastný.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="formulare" data-section aria-labelledby="h-formulare">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">03</span><h2 id="h-formulare">Formuláre a e‑maily</h2><span class="sec__c mono" data-count>0/6</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="fo-1" aria-describedby="fo-1-d"><label for="fo-1">Skúšobná správa naozaj prišla</label><p id="fo-1-d">Odošlite každý formulár a overte, že e‑mail dorazil do správnej schránky a nie do spamu.</p></li>
+          <li class="it"><input type="checkbox" id="fo-2" aria-describedby="fo-2-d"><label for="fo-2">E‑maily odchádzajú cez SMTP</label><p id="fo-2-d">WordPress neposiela poštu predvolenou funkciou servera a doména má nastavené SPF a DKIM.</p></li>
+          <li class="it"><input type="checkbox" id="fo-3" aria-describedby="fo-3-d"><label for="fo-3">Návštevník dostane potvrdenie</label><p id="fo-3-d">Po odoslaní vidí jasnú správu, čo sa stalo a kedy sa mu ozvete.</p></li>
+          <li class="it"><input type="checkbox" id="fo-4" aria-describedby="fo-4-d"><label for="fo-4">Chybové hlášky sú zrozumiteľné</label><p id="fo-4-d">Prázdne alebo nesprávne pole povie, čo opraviť, a už vyplnené údaje nezmiznú.</p></li>
+          <li class="it"><input type="checkbox" id="fo-5" aria-describedby="fo-5-d"><label for="fo-5">Formulár je chránený proti spamu</label><p id="fo-5-d">Ochrana je zapnutá a bežného človeka pri odosielaní neblokuje.</p></li>
+          <li class="it"><input type="checkbox" id="fo-6" aria-describedby="fo-6-d"><label for="fo-6">Rezervácia alebo objednávka prejde celá</label><p id="fo-6-d">Ak web prijíma rezervácie či platby, skúšobná objednávka prešla až po potvrdzujúci e‑mail.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="seo" data-section aria-labelledby="h-seo">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">04</span><h2 id="h-seo">SEO a meranie</h2><span class="sec__c mono" data-count>0/7</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="se-1" aria-describedby="se-1-d"><label for="se-1">Vyhľadávače majú povolený prístup</label><p id="se-1-d">V časti Nastavenia › Čítanie je vypnutá voľba, ktorá vyhľadávačom bráni web indexovať.</p></li>
+          <li class="it"><input type="checkbox" id="se-2" aria-describedby="se-2-d"><label for="se-2">Každá stránka má vlastný titulok a popis</label><p id="se-2-d">Titulok aj meta popis hovoria, čo na stránke je, a neopakujú sa.</p></li>
+          <li class="it"><input type="checkbox" id="se-3" aria-describedby="se-3-d"><label for="se-3">Adresy stránok sú čitateľné</label><p id="se-3-d">Trvalé odkazy majú tvar /sluzby/, nie ?p=123, a po spustení sa už nemenia.</p></li>
+          <li class="it"><input type="checkbox" id="se-4" aria-describedby="se-4-d"><label for="se-4">Sitemap a robots.txt sú v poriadku</label><p id="se-4-d">Sitemap existuje, robots.txt web neblokuje a web je pridaný v Google Search Console.</p></li>
+          <li class="it"><input type="checkbox" id="se-5" aria-describedby="se-5-d"><label for="se-5">Staré adresy sú presmerované</label><p id="se-5-d">Ak web nahrádza starší, pôvodné adresy vedú presmerovaním 301 na nové stránky.</p></li>
+          <li class="it"><input type="checkbox" id="se-6" aria-describedby="se-6-d"><label for="se-6">Zdieľaný odkaz má správny náhľad</label><p id="se-6-d">Odkaz poslaný v správe alebo na sociálnej sieti ukáže váš obrázok, titulok a popis.</p></li>
+          <li class="it"><input type="checkbox" id="se-7" aria-describedby="se-7-d"><label for="se-7">Meranie návštevnosti beží</label><p id="se-7-d">Analytika zbiera údaje, nepočíta vaše vlastné návštevy a spúšťa sa až po súhlase, ak ho vyžaduje.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="rychlost" data-section aria-labelledby="h-rychlost">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">05</span><h2 id="h-rychlost">Rýchlosť</h2><span class="sec__c mono" data-count>0/5</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="ry-1" aria-describedby="ry-1-d"><label for="ry-1">Obrázky sú zmenšené</label><p id="ry-1-d">Žiadna fotka nemá niekoľko megabajtov. Použite WebP alebo AVIF v rozmeroch, v akých sa naozaj zobrazujú.</p></li>
+          <li class="it"><input type="checkbox" id="ry-2" aria-describedby="ry-2-d"><label for="ry-2">Cache je zapnutá</label><p id="ry-2-d">Stránky sa ukladajú do cache a po zmene obsahu sa cache vyčistí.</p></li>
+          <li class="it"><input type="checkbox" id="ry-3" aria-describedby="ry-3-d"><label for="ry-3">Test rýchlosti na mobile dopadol dobre</label><p id="ry-3-d">PageSpeed Insights nehlási zásadný problém na domovskej ani na najdôležitejšej podstránke.</p></li>
+          <li class="it"><input type="checkbox" id="ry-4" aria-describedby="ry-4-d"><label for="ry-4">Nepotrebné pluginy a témy sú odstránené</label><p id="ry-4-d">Nestačí ich vypnúť. Čo sa nepoužíva, je zmazané.</p></li>
+          <li class="it"><input type="checkbox" id="ry-5" aria-describedby="ry-5-d"><label for="ry-5">Písma a videá nezdržujú</label><p id="ry-5-d">Písma sa načítavajú z vášho servera iba v potrebných rezoch a videá sa nespúšťajú samy so zvukom.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="bezpecnost" data-section aria-labelledby="h-bezpecnost">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">06</span><h2 id="h-bezpecnost">Bezpečnosť a zálohy</h2><span class="sec__c mono" data-count>0/6</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="be-1" aria-describedby="be-1-d"><label for="be-1">HTTPS funguje všade</label><p id="be-1-d">Certifikát je platný, adresa s http sa presmeruje na https a prehliadač nehlási zmiešaný obsah.</p></li>
+          <li class="it"><input type="checkbox" id="be-2" aria-describedby="be-2-d"><label for="be-2">Účty majú silné heslá</label><p id="be-2-d">Každý správca má vlastný účet, žiadny sa nevolá „admin“ a ideálne je zapnuté dvojstupňové overenie.</p></li>
+          <li class="it"><input type="checkbox" id="be-3" aria-describedby="be-3-d"><label for="be-3">Všetko je aktualizované</label><p id="be-3-d">WordPress, téma, pluginy aj verzia PHP na hostingu.</p></li>
+          <li class="it"><input type="checkbox" id="be-4" aria-describedby="be-4-d"><label for="be-4">Zálohy bežia automaticky</label><p id="be-4-d">Ukladajú sa mimo servera a obnovu zo zálohy ste si aspoň raz vyskúšali.</p></li>
+          <li class="it"><input type="checkbox" id="be-5" aria-describedby="be-5-d"><label for="be-5">Ladenie je vypnuté</label><p id="be-5-d">WP_DEBUG je vypnutý, chyby sa nevypisujú návštevníkom a testovacie účty sú zmazané.</p></li>
+          <li class="it"><input type="checkbox" id="be-6" aria-describedby="be-6-d"><label for="be-6">Prihlásenie je chránené</label><p id="be-6-d">Počet pokusov o prihlásenie je obmedzený a úprava súborov priamo z administrácie je vypnutá.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="pravo" data-section aria-labelledby="h-pravo">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">07</span><h2 id="h-pravo">Právne náležitosti</h2><span class="sec__c mono" data-count>0/5</span></div>
+        <p class="sec__note">Praktická pomôcka, nie právne poradenstvo. Pri pochybnostiach sa poraďte s právnikom.</p>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="pr-1" aria-describedby="pr-1-d"><label for="pr-1">Zásady ochrany osobných údajov sú zverejnené</label><p id="pr-1-d">Stránka je odkazovaná z pätičky a popisuje údaje, ktoré naozaj zbierate.</p></li>
+          <li class="it"><input type="checkbox" id="pr-2" aria-describedby="pr-2-d"><label for="pr-2">Cookie lišta rešpektuje voľbu</label><p id="pr-2-d">Nepotrebné cookies sa uložia až po súhlase a odmietnuť je rovnako jednoduché ako súhlasiť.</p></li>
+          <li class="it"><input type="checkbox" id="pr-3" aria-describedby="pr-3-d"><label for="pr-3">Údaje o prevádzkovateľovi sú na webe</label><p id="pr-3-d">Obchodné meno, sídlo, IČO a kontakt sa dajú ľahko nájsť.</p></li>
+          <li class="it"><input type="checkbox" id="pr-4" aria-describedby="pr-4-d"><label for="pr-4">Formuláre informujú o spracovaní údajov</label><p id="pr-4-d">Pri formulári je odkaz na zásady a súhlas s marketingom nie je vopred označený.</p></li>
+          <li class="it"><input type="checkbox" id="pr-5" aria-describedby="pr-5-d"><label for="pr-5">E‑shop má obchodné podmienky</label><p id="pr-5-d">Ak predávate, sú zverejnené obchodné podmienky, reklamácie a odstúpenie od zmluvy. Ak nepredávate, bod odškrtnite.</p></li>
+        </ul>
+      </section>
+
+      <section class="sec card" id="spustenie" data-section aria-labelledby="h-spustenie">
+        <div class="sec__h"><span class="sec__n mono" aria-hidden="true">08</span><h2 id="h-spustenie">Deň spustenia</h2><span class="sec__c mono" data-count>0/6</span></div>
+        <ul class="items">
+          <li class="it"><input type="checkbox" id="sp-1" aria-describedby="sp-1-d"><label for="sp-1">Pred prepnutím je čerstvá záloha</label><p id="sp-1-d">Úplná záloha súborov aj databázy, uložená mimo servera.</p></li>
+          <li class="it"><input type="checkbox" id="sp-2" aria-describedby="sp-2-d"><label for="sp-2">Doména smeruje na správny server</label><p id="sp-2-d">Web sa otvorí s www aj bez www a jedna verzia sa presmeruje na druhú.</p></li>
+          <li class="it"><input type="checkbox" id="sp-3" aria-describedby="sp-3-d"><label for="sp-3">Adresy v nastaveniach sú ostré</label><p id="sp-3-d">Adresa WordPressu aj adresa webu sú na ostrej doméne a v obsahu nezostali odkazy na testovaciu.</p></li>
+          <li class="it"><input type="checkbox" id="sp-4" aria-describedby="sp-4-d"><label for="sp-4">Ostrý web ste prešli z telefónu</label><p id="sp-4-d">Domovská stránka, formulár a objednávka fungujú aj cez mobilné dáta, nielen na vašej Wi‑Fi.</p></li>
+          <li class="it"><input type="checkbox" id="sp-5" aria-describedby="sp-5-d"><label for="sp-5">Výpadok niekto zaznamená</label><p id="sp-5-d">Sledovanie dostupnosti pošle upozornenie, keď web prestane odpovedať.</p></li>
+          <li class="it"><input type="checkbox" id="sp-6" aria-describedby="sp-6-d"><label for="sp-6">Prístupy sú odovzdané</label><p id="sp-6-d">Majiteľ má prístup k doméne, hostingu aj WordPressu a vie, komu zavolať, keď sa niečo pokazí.</p></li>
+        </ul>
+      </section>
+
+      <section class="out card" id="export" aria-labelledby="h-export">
+        <h2 id="h-export">Poznámky a export</h2>
+        <p class="out__lead">Doplňte, o ktorý web ide, a zapíšte si, čo ešte treba dokončiť. Zoznam si potom stiahnete ako textový súbor, skopírujete do e‑mailu alebo vytlačíte.</p>
+        <div class="fields">
+          <div class="field"><label for="nazov">Názov alebo adresa webu <span class="sr">(nepovinné)</span></label><input type="text" id="nazov" maxlength="120" autocomplete="off" spellcheck="false" placeholder="napríklad mojafirma.sk"></div>
+          <div class="field"><label for="poznamky">Poznámky <span class="sr">(nepovinné)</span></label><textarea id="poznamky" maxlength="2000" rows="4" placeholder="Čo ešte treba dokončiť a kto to urobí"></textarea></div>
+        </div>
+        <div class="acts" id="akcie" hidden>
+          <button type="button" class="btn main" id="b-stiahnut">Stiahnuť ako .txt</button>
+          <button type="button" class="btn" id="b-kopirovat">Kopírovať text</button>
+          <button type="button" class="btn" id="b-tlacit">Tlačiť alebo uložiť PDF</button>
+          <button type="button" class="btn quiet" id="b-vymazat">Začať odznova</button>
+        </div>
+        <p class="status" id="stav" role="status" aria-live="polite"></p>
+        <p class="fine">Údaje zostávajú vo vašom prehliadači. Stránka nič neodosiela a nepoužíva cookies ani meranie.</p>
+        <noscript><p class="fine">Bez JavaScriptu môžete body odškrtávať a stránku vytlačiť, postup sa však neuloží a export nie je dostupný.</p></noscript>
+      </section>
+
+      <section class="cta card" aria-labelledby="h-cta">
+        <div>
+          <h2 id="h-cta">Chcete, aby web pred spustením prešiel ešte niekto druhý?</h2>
+          <p>Prejdem ho na mobile aj na počítači a pošlem vám zoznam toho, čo treba opraviť.</p>
+        </div>
+        <div class="acts">
+          <a class="btn main" href="../kontakt.html">Napísať správu</a>
+          <a class="btn" href="../index.html">Hlavná stránka</a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Davyd Konstantinov · Bratislava</span>
+    <a href="../index.html">Domov</a>
+    <a href="../kontakt.html">Kontakt</a>
+    <a href="../ochrana-udajov.html">Ochrana osobných údajov</a>
+    <a href="#top">Späť hore</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var KEY='kontrola-wp-v1',MAX_NAME=120,MAX_NOTE=2000,MAX_RAW=20000,RING=326.73;
+
+/* ---- pure logic (also exercised by portfolio-tool-test.mjs) ---- */
+function clip(v,n){
+  if(typeof v!=='string')return '';
+  return v.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g,'').slice(0,n);
+}
+function sanitize(raw,ids){
+  var out={v:1,done:[],name:'',note:''};
+  if(!raw||typeof raw!=='object'||Array.isArray(raw))return out;
+  if(Array.isArray(raw.done)){
+    for(var i=0;i<raw.done.length&&i<1000;i++){
+      var id=raw.done[i];
+      if(typeof id==='string'&&ids.indexOf(id)!==-1&&out.done.indexOf(id)===-1)out.done.push(id);
+    }
+  }
+  out.name=clip(raw.name,MAX_NAME).replace(/[\r\n\t]+/g,' ');
+  out.note=clip(raw.note,MAX_NOTE);
+  return out;
+}
+function parse(text,ids){
+  if(typeof text!=='string'||text.length>MAX_RAW)return sanitize(null,ids);
+  try{return sanitize(JSON.parse(text),ids)}catch(e){return sanitize(null,ids)}
+}
+function percent(done,total){
+  if(!(total>0))return 0;
+  var p=Math.round(done/total*100);
+  if(p===100&&done<total)p=99;
+  if(p===0&&done>0)p=1;
+  return p;
+}
+function exportText(model,state,date){
+  var total=0,done=0,body=[];
+  model.forEach(function(s){
+    var n=0,rows=s.items.map(function(it){
+      var on=state.done.indexOf(it.id)!==-1;
+      if(on)n++;
+      return (on?'[x] ':'[ ] ')+it.title;
+    });
+    total+=s.items.length;done+=n;
+    body.push('',s.title.toUpperCase()+' ('+n+'/'+s.items.length+')');
+    body=body.concat(rows);
+  });
+  var head=['Kontrola pred spustením WordPress webu'];
+  if(state.name)head.push('Web: '+state.name);
+  head.push('Dátum: '+date.getDate()+'. '+(date.getMonth()+1)+'. '+date.getFullYear());
+  head.push('Hotovo: '+done+' z '+total+' ('+percent(done,total)+' %)');
+  var tail=[];
+  if(state.note)tail.push('','POZNÁMKY',state.note.replace(/\r\n?/g,'\n'));
+  tail.push('','Zoznam: https://konstantinov.sk/kontrola/');
+  return head.concat(body,tail).join('\n').replace(/\n/g,'\r\n');
+}
+if(typeof document==='undefined'){
+  globalThis.__kontrola={sanitize:sanitize,parse:parse,percent:percent,exportText:exportText};
+  return;
+}
+
+/* ---- page ---- */
+function $(id){return document.getElementById(id)}
+function all(sel,root){return Array.prototype.slice.call((root||document).querySelectorAll(sel))}
+function labelOf(box){var l=box.labels&&box.labels[0];return l?l.textContent.trim():box.id}
+
+var sections=all('[data-section]').map(function(el){
+  return{el:el,title:el.querySelector('h2').textContent.trim(),boxes:all('input[type=checkbox]',el),
+    count:el.querySelector('[data-count]'),nav:document.querySelector('[data-nav="'+el.id+'"]'),done:false};
+});
+var boxes=all('#zoznam input[type=checkbox]'),ids=boxes.map(function(b){return b.id}),total=boxes.length;
+var nameEl=$('nazov'),noteEl=$('poznamky'),statusEl=$('stav'),resetBtn=$('b-vymazat');
+
+var store=null;
+try{store=window.localStorage;store.setItem(KEY+'-t','1');store.removeItem(KEY+'-t')}catch(e){store=null}
+function read(){try{return store?store.getItem(KEY):null}catch(e){return null}}
+function save(){if(!store)return;try{store.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function say(msg){statusEl.textContent='';window.setTimeout(function(){statusEl.textContent=msg},30)}
+function model(){return sections.map(function(s){return{title:s.title,items:s.boxes.map(function(b){return{id:b.id,title:labelOf(b)}})}})}
+
+var state=parse(read(),ids);
+
+function render(announce){
+  var done=state.done.length,p=percent(done,total),text='Hotovo '+done+' z '+total;
+  $('pct').textContent=p+' %';
+  $('ring').style.strokeDashoffset=String(RING*(1-(total?done/total:0)));
+  $('hbar').style.transform='scaleX('+(total?done/total:0)+')';
+  $('hcount').textContent=done+'/'+total;
+  var bar=$('pocet');
+  bar.textContent=text;
+  bar.setAttribute('aria-valuemax',String(total));
+  bar.setAttribute('aria-valuenow',String(done));
+  bar.setAttribute('aria-valuetext',text);
+  var finished=null;
+  sections.forEach(function(s){
+    var n=s.boxes.filter(function(b){return b.checked}).length,t=n+'/'+s.boxes.length,full=n===s.boxes.length;
+    s.count.textContent=t;
+    s.el.classList.toggle('is-done',full);
+    if(s.nav){s.nav.classList.toggle('is-done',full);var c=s.nav.querySelector('span');if(c)c.textContent=t}
+    if(full&&!s.done)finished=s.title;
+    s.done=full;
+  });
+  if(announce){
+    if(done===total&&total>0)say('Všetko je hotové. Web je pripravený na spustenie.');
+    else if(finished)say('Oblasť „'+finished+'“ je hotová.');
+  }
+}
+function apply(){
+  boxes.forEach(function(b){b.checked=state.done.indexOf(b.id)!==-1});
+  if(nameEl.value!==state.name)nameEl.value=state.name;
+  if(noteEl.value!==state.note)noteEl.value=state.note;
+  render(false);
+}
+function stamp(d){function z(n){return n<10?'0'+n:''+n}return d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())}
+function fillPrint(){
+  var d=new Date(),lines=[];
+  if(state.name)lines.push('Web: '+state.name);
+  lines.push('Dátum: '+d.getDate()+'. '+(d.getMonth()+1)+'. '+d.getFullYear()+' · Hotovo '+state.done.length+' z '+total);
+  if(state.note)lines.push('Poznámky: '+state.note);
+  $('tlac').textContent=lines.join('\n');
+}
+function disarm(){resetBtn.removeAttribute('data-armed');resetBtn.classList.remove('warn');resetBtn.textContent='Začať odznova'}
+
+$('zoznam').addEventListener('change',function(e){
+  var t=e.target;
+  if(!t||t.type!=='checkbox')return;
+  state.done=boxes.filter(function(b){return b.checked}).map(function(b){return b.id});
+  save();render(true);
+});
+nameEl.addEventListener('input',function(){state.name=clip(nameEl.value,MAX_NAME).replace(/[\r\n\t]+/g,' ');save()});
+noteEl.addEventListener('input',function(){state.note=clip(noteEl.value,MAX_NOTE);save()});
+
+$('b-stiahnut').addEventListener('click',function(){
+  try{
+    var d=new Date(),blob=new Blob(['﻿'+exportText(model(),state,d)],{type:'text/plain;charset=utf-8'});
+    var url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='kontrola-wordpress-'+stamp(d)+'.txt';a.hidden=true;
+    document.body.appendChild(a);a.click();a.remove();
+    window.setTimeout(function(){URL.revokeObjectURL(url)},4000);
+    say('Súbor sa sťahuje.');
+  }catch(e){say('Stiahnutie sa nepodarilo. Skúste text skopírovať.')}
+});
+$('b-kopirovat').addEventListener('click',function(){
+  var text=exportText(model(),state,new Date());
+  function fallback(){
+    var ta=document.createElement('textarea'),ok=false;
+    ta.value=text;ta.setAttribute('readonly','');ta.className='sr';
+    document.body.appendChild(ta);ta.select();
+    try{ok=document.execCommand('copy')}catch(e){ok=false}
+    ta.remove();
+    say(ok?'Text je skopírovaný.':'Kopírovanie sa nepodarilo. Použite stiahnutie súboru.');
+  }
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(function(){say('Text je skopírovaný.')},fallback);
+  else fallback();
+});
+$('b-tlacit').addEventListener('click',function(){fillPrint();window.print()});
+window.addEventListener('beforeprint',fillPrint);
+resetBtn.addEventListener('click',function(){
+  if(!resetBtn.hasAttribute('data-armed')){
+    resetBtn.setAttribute('data-armed','');resetBtn.classList.add('warn');
+    resetBtn.textContent='Naozaj vymazať všetko?';
+    say('Kliknite ešte raz a zoznam sa vymaže.');
+    window.setTimeout(disarm,6000);
+    return;
+  }
+  disarm();
+  state=sanitize(null,ids);
+  try{if(store)store.removeItem(KEY)}catch(e){}
+  sections.forEach(function(s){s.done=false});
+  apply();
+  say('Zoznam je vymazaný.');
+});
+window.addEventListener('storage',function(e){
+  if(e.key!==null&&e.key!==KEY)return;
+  state=parse(e.key===null?null:e.newValue,ids);
+  apply();
+});
+
+$('f-total').textContent=String(total);
+$('f-sec').textContent=String(sections.length);
+if(!store)$('ulozenie').textContent='Prehliadač nepovolil ukladanie. Postup platí, kým stránku nezatvoríte.';
+$('akcie').hidden=false;
+apply();
+document.documentElement.setAttribute('data-ready','1');
+})();
+</script>
+</body>
+</html>
