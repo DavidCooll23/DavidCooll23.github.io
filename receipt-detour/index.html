@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Receipt Detour Upload</title>
+<style>
+:root{color:#152c36;background:#faf9f5;font:17px/1.6 system-ui,sans-serif}
+body{max-width:40rem;margin:0 auto;padding:clamp(20px,5vw,56px) 6vw}
+header,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:.9rem}
+header{padding-bottom:22px;border-bottom:1px solid #b7c8ca;font-weight:650}
+svg{width:34px;height:40px}
+h1,h2{line-height:1.13;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:1.1em 0 .45em}
+h2{font-size:1.3rem;margin:1.6em 0 .5em}
+p{margin:.5em 0 1em}
+a{color:#00675e;text-underline-offset:.2em}
+a:hover{color:#9e3b15}
+a:focus-visible{outline:3px solid #dc752c;outline-offset:3px}
+footer{margin-top:42px;padding:20px 0;border-top:1px solid #b7c8ca;gap:8px 24px}
+small{color:#4b6066}
+li{margin-bottom:.55em}
+ol{padding-left:1.4em}
+li::marker{font-weight:bold;color:#00675e}
+</style>
+</head>
+<body>
+<header><svg viewBox="0 0 34 40" aria-hidden="true"><path fill="#00675e" d="M1 1h32v38l-8-4-8 4-8-4-8 4Z"/><path d="M9 13l8-7 8 7m-8-6v15M8 28h18" stroke="white" fill="none" stroke-width="2.5"/></svg>Receipt Detour Upload</header>
+<main>
+<h1>Receipt Detour Upload</h1>
+<p>A Windows desktop tool for the owner of the Receipt Detour YouTube channel. It uploads finished videos, checks their details and schedules publication through YouTube API Services.</p>
+<h2>How an upload works</h2>
+<ol>
+<li>The owner signs in with Google. The app checks the selected channel against Receipt Detour before transferring a file.</li>
+<li>The app uploads the chosen video as private, along with its title, description and any supplied tags. It checks processing and attaches the supplied thumbnail.</li>
+<li>For a scheduled release, the app sends the requested date and time to YouTube and reads them back. A private test has no release date.</li>
+</ol>
+<h2>Why Google access is requested</h2>
+<p>The app needs permission to manage YouTube videos so it can set a release time after checking the upload. The permission also allows deletion, but the app has no delete command.</p>
+<p>The uploader runs on the owner’s computer. This page provides documentation only. There is no public registration or file upload here.</p>
+<h2 id="terms">Terms of use</h2>
+<p>Only the channel owner may use this tool. The owner is responsible for having the rights to each upload and checking its release settings. By using the app, you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Review the <a href="https://konstantinov.sk/receipt-detour/privacy/">privacy policy</a> before connecting a Google account.</p>
+</main>
+<footer><a href="https://konstantinov.sk/receipt-detour/privacy/">Privacy policy</a><a href="https://konstantinov.sk/kontakt.html#qf">Contact the developer</a></footer>
+</body>
+</html>
