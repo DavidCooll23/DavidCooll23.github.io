@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "version": "0.1.2",
+  "versionCode": 103,
+  "createdAt": "2026-12-24T21:22:46.670Z",
+  "notes": "Плавный показ без лишних остановок, быстрый возврат после обрыва связи, постоянная страница",
+  "files": {
+    "windows": {
+      "name": "kinoshka-setup-103.exe",
+      "size": 181577187,
+      "sha256": "d37c42ea62fec052f7764c6cdd5bb5085264e5ad4a0f36864fbbb06f61d9ead6",
+      "versionCode": 103
+    },
+    "android": {
+      "name": "kinoshka-102.apk",
+      "size": 2713452,
+      "sha256": "8d732d2512e8327f4b9e2443717a40bf4bd1005f017c997ca1f7848db74154a4",
+      "versionCode": 102,
+      "certSha256": "91d2fe712dfd685ad80f46053657c87c91c963816b547b56bccb3e41cbb7cbe7"
+    },
+    "web": {
+      "name": "kinoshka-web-103.zip",
+      "size": 2629130,
+      "sha256": "4a110e003f48492548fb00f02f9df5a337dabb27109db8a0774c545eaf94da29",
+      "versionCode": 103,
+      "minNative": 102
+    }
+  }
+}

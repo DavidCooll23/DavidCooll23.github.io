@@ -1,4 +1,4 @@
-«Киношка» (https://konstantinov.sk/kino): сторонние программы, библиотеки и шрифты
+«Киношка» (https://konstantinov.sk/kino/): сторонние программы, библиотеки и шрифты
 Этот файл создаётся командой node scripts/licenses.mjs. Пояснения: docs/ЛИЦЕНЗИИ.md.
 Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
 
